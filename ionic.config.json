@@ -1,0 +1,7 @@
+{
+  "name": "my-party",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
