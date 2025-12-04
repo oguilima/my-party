@@ -1,0 +1,28 @@
+.post{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.imgHeader{
+    border-radius: 30px;
+    
+}
+
+.icon{
+    cursor: pointer;
+}
+
+ion-avatar {
+  padding: 10px;
+}
+
+.footer{
+    display: flex;
+    justify-content: space-around;
+}
+
+.foot-item{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
